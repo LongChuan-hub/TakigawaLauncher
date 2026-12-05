@@ -7,7 +7,7 @@
 **把「装一个 Minecraft」压缩成一次点击。**
 单文件、免安装、带液态玻璃外观的 Windows 启动器。
 
-![version](https://img.shields.io/badge/version-1.5.5-7C6CF0?style=flat-square)
+![version](https://img.shields.io/badge/version-1.5.6-7C6CF0?style=flat-square)
 ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20x64-0A7CFF?style=flat-square)
 ![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?style=flat-square)
 ![license](https://img.shields.io/badge/license-Proprietary-9AA0A6?style=flat-square)
@@ -34,13 +34,13 @@
 
 | 版本 | 说明 | 文件 |
 | --- | --- | --- |
-| **1.5.5** ★ | 当前推荐：半透明玻璃面板压平，动效柔和 | [TakigawaLauncher_v1.5.5.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.5/TakigawaLauncher_v1.5.5.exe) |
+| **1.5.6** ★ | 当前推荐：简称 TMCL，新增模组管理 | [TakigawaLauncher_v1.5.6.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.6/TakigawaLauncher_v1.5.6.exe) |
+| 1.5.5 | 半透明玻璃面板压平，动效柔和 | [TakigawaLauncher_v1.5.5.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.5/TakigawaLauncher_v1.5.5.exe) |
 | 1.5.4 | 白色分区改半透明 + 顶部高光 | [TakigawaLauncher_v1.5.4.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.4/TakigawaLauncher_v1.5.4.exe) |
 | 1.5.3 | 修标签滑块起点，次级按钮加强 | [TakigawaLauncher_v1.5.3.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.3/TakigawaLauncher_v1.5.3.exe) |
 | 1.4 | 加载器真正单版本（1.4.2） | [TakigawaLauncher_v1.4.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.4/TakigawaLauncher_v1.4.exe) |
-| 1.3 | 首个闭源单文件版 | [TakigawaLauncher_v1.3.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.3/TakigawaLauncher_v1.3.exe) |
 
-更早的 1.0 / 1.1 / 1.2 在 [Releases](https://github.com/LongChuan-hub/TakigawaLauncher/releases) 里，可以拿来对比这几年界面怎么变的。
+更早的 1.0 / 1.1 / 1.2 / 1.3 在 [Releases](https://github.com/LongChuan-hub/TakigawaLauncher/releases) 里，可以拿来对比这几年界面怎么变的。
 
 > 所有安装包都是单文件、已做字符串加密。校验值见每个 Release 的说明，或下方的 [校验](#校验)。
 
@@ -55,6 +55,12 @@
 <img src="assets/shot-download.png" width="49%">
 <img src="assets/shot-resource.png" width="49%">
 </div>
+
+<div align="center">
+<img src="assets/shot-mod-manager.png" width="66%">
+</div>
+
+<p align="center"><sub>模组管理：按版本列出 mods 里的 jar，启用、禁用、删除都不用再开文件夹</sub></p>
 
 ## 能做什么
 
@@ -94,6 +100,7 @@ Modrinth 搜索模组 / 光影 / 材质 / 整合包，按游戏版本与加载�
 
 | 版本 | 主题 |
 | --- | --- |
+| 1.5.6 | 简称 TMCL，关于页精简，新增模组管理 |
 | 1.5.5 | 高光压平，回到扁平简约 |
 | 1.5.4 | 白色分区改半透明，加玻璃高光与亮边 |
 | 1.5.3 | 修标签滑块总从左边滑过来的错误 |
