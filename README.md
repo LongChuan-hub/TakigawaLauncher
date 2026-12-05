@@ -1,72 +1,121 @@
+<div align="center">
+
+<img src="assets/banner.png" alt="Takigawa Launcher" width="100%">
+
 # Takigawa Launcher
 
-**一个单文件、开箱即用的 Minecraft: Java Edition 启动器。由泷川制作。**
+**把「装一个 Minecraft」压缩成一次点击。**
+单文件、免安装、带液态玻璃外观的 Windows 启动器。
 
-![启动页](screenshots/launch.png)
+![version](https://img.shields.io/badge/version-1.5.5-7C6CF0?style=flat-square)
+![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20x64-0A7CFF?style=flat-square)
+![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?style=flat-square)
+![license](https://img.shields.io/badge/license-Proprietary-9AA0A6?style=flat-square)
+![downloads](https://img.shields.io/github/downloads/YOUR_GITHUB/takigawa-launcher/total?style=flat-square&color=7C6CF0)
 
-A lightweight, single-file Minecraft: Java Edition launcher for Windows. Players sign in with
-their own Microsoft account and launch games they own — nothing else is required.
+[下载最新版](https://github.com/YOUR_GITHUB/takigawa-launcher/releases/latest) · [全部版本](https://github.com/YOUR_GITHUB/takigawa-launcher/releases) · [常见问题](#常见问题)
 
----
-
-## 特点
-
-- **单文件**：只有一个 exe，双击就能跑，不需要安装 .NET 或 Java。
-- **便携**：游戏默认装在 exe 旁边的 `.minecraft` 文件夹里，整个文件夹拷走就能带走存档与配置。
-- **正版登录**：三步完成。打开浏览器 → 输入屏幕上的一次性验证码 → 回来即自动登录，不需要填写任何开发者信息。
-- **多账号**：正版账号与离线账号可以并存，随时切换；离线模式可自定义 UUID。
-- **版本下载**：官方源与 BMCLAPI 镜像可切，支持正式版、快照与远古版本。
-- **模组加载器**：Fabric 一键配置；NeoForge / Forge 复刻官方安装器流程（解包、映射、打补丁）。
-- **资源下载**：内置 Modrinth 搜索，支持模组、光影、材质包、整合包，可按版本与加载器筛选。
-- **整合包**：`.zip` / `.mrpack` 直接拖进窗口即可安装，也可以从资源页一键下载安装。
-- **Java 自动匹配与下载**：按版本挑选 Java 8 / 17 / 21 / 25，缺失时自动获取 Temurin JRE。
-- **皮肤与披风**：正版账号可直接上传皮肤、切换披风。
-- **5 套主题**：含深色模式，切换即时生效。
-
-## 截图
-
-| 版本下载 | 资源与整合包 |
-| --- | --- |
-| ![版本下载](screenshots/download.png) | ![整合包](screenshots/modpack.png) |
-
-| 设置 | 深色模式 |
-| --- | --- |
-| ![设置](screenshots/settings.png) | ![深色](screenshots/dark.png) |
-
-## 系统要求
-
-- Windows 10 / 11（x64）
-- 无需预装 .NET 运行时
-
-## 关于分发
-
-本启动器自 1.3 版起为**闭源分发**，仅提供可执行文件，不提供源码。
-程序集经过字符串加密与符号处理，不含调试信息。
-
-## 免责声明
-
-本启动器由**泷川**制作，仅用于方便地管理 Minecraft 游戏文件与启动游戏，
-与 Mojang Studios、Microsoft 无任何关联，也未获得其授权或认可。
-Minecraft 是 Mojang Studios 的商标，请通过官方渠道购买正版以支持开发者。
-本软件按现状提供，使用本软件产生的任何后果由使用者自行承担。
-
-## 更新日志
-
-### 1.3.0
-
-- 登录流程重做：打开浏览器 → 输入验证码 → 自动完成，不再涉及任何开发者参数
-- 打包为单个 exe，游戏默认目录改为 exe 同级 `.minecraft`
-- 关于页补充制作信息与更新日志
-- 构建改为闭源流程：字符串加密、去除调试符号、单文件压缩
-
-### 1.2.0
-
-- Java 缺失时自动下载对应版本，新增 Java 25
-- 整合包安装（`.zip` / `.mrpack` 拖拽）与整合包下载标签
-- 皮肤与披风更换窗口
-- 正版多账号切换、离线购买提示
-- 5 套主题与深色模式，全新的像素图标
+</div>
 
 ---
 
-© 2026 泷川（Takigawa）。保留所有权利。
+## 它解决什么
+
+原版启动器要你手动挑 Java、手动装 Forge、手动把 mod 丢进文件夹，一步错就进不去游戏。Takigawa 把这些都收进一个 64 MB 的 exe 里：
+
+- **下载即用** — 自包含 .NET 运行时，不需要装任何环境，双击就是完整界面。
+- **加载器只出一个版本** — 装 Forge / NeoForge / Fabric 时把原版 JSON 真正合并进去，列表里不会再出现「原版 + 加载器」两条，存档与模组按版本隔离。
+- **Java 自己找、自己装** — 按版本要求匹配 8 / 17 / 21 / 25，本机缺失时自动拉取 Temurin JRE，不再对着 `UnsupportedClassVersionError` 发愁。
+- **资源就在启动器里** — 内置 Modrinth 搜索，模组、光影、材质包、整合包直接装进指定版本；`.zip` / `.mrpack` 拖进窗口也能装。
+
+## 下载
+
+只提供 Windows x64 单文件，下载即用，不写注册表。首次运行建议放在**非系统盘的空文件夹**里，它会就地生成 `.minecraft`（也可以在设置里指向已有的游戏目录）。
+
+| 版本 | 说明 | 文件 |
+| --- | --- | --- |
+| **1.5.5** ★ | 当前推荐：半透明玻璃面板压平，动效柔和 | [TakigawaLauncher_v1.5.5.exe](https://github.com/YOUR_GITHUB/takigawa-launcher/releases/download/v1.5.5/TakigawaLauncher_v1.5.5.exe) |
+| 1.5.4 | 白色分区改半透明 + 顶部高光 | [TakigawaLauncher_v1.5.4.exe](https://github.com/YOUR_GITHUB/takigawa-launcher/releases/download/v1.5.4/TakigawaLauncher_v1.5.4.exe) |
+| 1.5.3 | 修标签滑块起点，次级按钮加强 | [TakigawaLauncher_v1.5.3.exe](https://github.com/YOUR_GITHUB/takigawa-launcher/releases/download/v1.5.3/TakigawaLauncher_v1.5.3.exe) |
+| 1.4 | 加载器真正单版本（1.4.2） | [TakigawaLauncher_v1.4.exe](https://github.com/YOUR_GITHUB/takigawa-launcher/releases/download/v1.4/TakigawaLauncher_v1.4.exe) |
+| 1.3 | 首个闭源单文件版 | [TakigawaLauncher_v1.3.exe](https://github.com/YOUR_GITHUB/takigawa-launcher/releases/download/v1.3/TakigawaLauncher_v1.3.exe) |
+
+更早的 1.0 / 1.1 / 1.2 在 [Releases](https://github.com/YOUR_GITHUB/takigawa-launcher/releases) 里，可以拿来对比这几年界面怎么变的。
+
+> 所有安装包都是单文件、已做字符串加密。校验值见每个 Release 的说明，或下方的 [校验](#校验)。
+
+## 界面
+
+<div align="center">
+<img src="assets/shot-launch-midnight.png" width="49%">
+<img src="assets/shot-settings.png" width="49%">
+</div>
+
+<div align="center">
+<img src="assets/shot-download.png" width="49%">
+<img src="assets/shot-resource.png" width="49%">
+</div>
+
+## 能做什么
+
+**装游戏**
+官方源 / BMCLAPI 镜像自动择优；正式版、快照、远古版本都能装；断点续传，失败自动换源。
+
+**管版本**
+已装版本列表、一键删除、打开版本目录、刷新列表；每个版本独立存档、独立模组、独立光影；启动前自检游戏文件、Java 版本、玩家名。
+
+**找资源**
+Modrinth 搜索模组 / 光影 / 材质 / 整合包，按游戏版本与加载器过滤，选一个目标版本直接装；整合包支持 `.mrpack` 与 CurseForge 导出的 `.zip`，解压做了越界拦截。
+
+**账号**
+离线模式自定义名字与 UUID；微软正版登录按提示在浏览器确认即可，令牌只留在本机配置里；多账号切换、皮肤与披风换装。
+
+**外观**
+五套配色（经典浅灰、海蓝、森林绿、深色、午夜紫），液态玻璃面板与按钮，标签选中块在页签间柔软滑动，背景极光缓慢漂移。
+
+## 常见问题
+
+**打开时 Windows 提示「已保护你的电脑」？**
+单文件自解压程序的常见现象。点「更多信息 → 仍要运行」，或在文件属性里勾选「解除锁定」。程序不联网写系统目录，配置只在 `%APPDATA%\TakigawaLauncher`。
+
+**第一次启动要等十几秒？**
+单文件包在首次运行时会解压运行时到临时目录，之后启动是秒开。
+
+**提示缺 Java？**
+什么都不用做。启动器会按所选版本需要的版本号自动下载 Temurin JRE；如果你想用本机已有的 Java，在设置里指定路径即可。
+
+**正版登录提示审核中？**
+微软应用注册还在审核，接口暂时返回 403。离线模式不受影响。
+
+**为什么不提供源码了？**
+1.0 时期是开源的，从 1.3 起转为闭源发布：只分发单文件 exe，仓库不再包含源代码。早期版本的源码也不再单独提供。
+
+## 版本历史
+
+| 版本 | 主题 |
+| --- | --- |
+| 1.5.5 | 高光压平，回到扁平简约 |
+| 1.5.4 | 白色分区改半透明，加玻璃高光与亮边 |
+| 1.5.3 | 修标签滑块总从左边滑过来的错误 |
+| 1.5.2 | 删掉音效，所有动效放慢改柔 |
+| 1.5.1 | 液态滑动 + 界面音效 |
+| 1.5.0 | 外观重做：液态玻璃 |
+| 1.4 | 加载器合并为单版本，修单版本选不中 |
+| 1.3 | 登录零参数化、单文件、闭源 |
+| 1.2 | Java 自动下载、整合包、主题 |
+| 1.1 | 改名 Takigawa、接入微软登录 |
+| 1.0 | 从零实现：下载、安装、启动 |
+
+## 校验
+
+每个 Release 的说明里都带 SHA256。在 PowerShell 里核对：
+
+```powershell
+Get-FileHash .\TakigawaLauncher_v1.5.5.exe -Algorithm SHA256
+```
+
+## 声明
+
+本项目与 Mojang Studios、Microsoft 无关联，未获其背书。Minecraft 是 Mojang 的商标。启动器只做下载、安装、启动的编排，不分发游戏本体。
+
+<div align="center"><sub>Built with C# / .NET 8 / WPF · 界面用 XAML 手写，没有第三方 UI 框架</sub></div>
