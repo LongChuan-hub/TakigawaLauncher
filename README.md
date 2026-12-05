@@ -11,9 +11,9 @@
 ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20x64-0A7CFF?style=flat-square)
 ![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?style=flat-square)
 ![license](https://img.shields.io/badge/license-Proprietary-9AA0A6?style=flat-square)
-![downloads](https://img.shields.io/github/downloads/YOUR_GITHUB/takigawa-launcher/total?style=flat-square&color=7C6CF0)
+![downloads](https://img.shields.io/github/downloads/LongChuan-hub/TakigawaLauncher/total?style=flat-square&color=7C6CF0)
 
-[下载最新版](https://github.com/YOUR_GITHUB/takigawa-launcher/releases/latest) · [全部版本](https://github.com/YOUR_GITHUB/takigawa-launcher/releases) · [常见问题](#常见问题)
+[下载最新版](https://github.com/LongChuan-hub/TakigawaLauncher/releases/latest) · [全部版本](https://github.com/LongChuan-hub/TakigawaLauncher/releases) · [常见问题](#常见问题)
 
 </div>
 
@@ -34,13 +34,13 @@
 
 | 版本 | 说明 | 文件 |
 | --- | --- | --- |
-| **1.5.5** ★ | 当前推荐：半透明玻璃面板压平，动效柔和 | [TakigawaLauncher_v1.5.5.exe](https://github.com/YOUR_GITHUB/takigawa-launcher/releases/download/v1.5.5/TakigawaLauncher_v1.5.5.exe) |
-| 1.5.4 | 白色分区改半透明 + 顶部高光 | [TakigawaLauncher_v1.5.4.exe](https://github.com/YOUR_GITHUB/takigawa-launcher/releases/download/v1.5.4/TakigawaLauncher_v1.5.4.exe) |
-| 1.5.3 | 修标签滑块起点，次级按钮加强 | [TakigawaLauncher_v1.5.3.exe](https://github.com/YOUR_GITHUB/takigawa-launcher/releases/download/v1.5.3/TakigawaLauncher_v1.5.3.exe) |
-| 1.4 | 加载器真正单版本（1.4.2） | [TakigawaLauncher_v1.4.exe](https://github.com/YOUR_GITHUB/takigawa-launcher/releases/download/v1.4/TakigawaLauncher_v1.4.exe) |
-| 1.3 | 首个闭源单文件版 | [TakigawaLauncher_v1.3.exe](https://github.com/YOUR_GITHUB/takigawa-launcher/releases/download/v1.3/TakigawaLauncher_v1.3.exe) |
+| **1.5.5** ★ | 当前推荐：半透明玻璃面板压平，动效柔和 | [TakigawaLauncher_v1.5.5.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.5/TakigawaLauncher_v1.5.5.exe) |
+| 1.5.4 | 白色分区改半透明 + 顶部高光 | [TakigawaLauncher_v1.5.4.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.4/TakigawaLauncher_v1.5.4.exe) |
+| 1.5.3 | 修标签滑块起点，次级按钮加强 | [TakigawaLauncher_v1.5.3.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.3/TakigawaLauncher_v1.5.3.exe) |
+| 1.4 | 加载器真正单版本（1.4.2） | [TakigawaLauncher_v1.4.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.4/TakigawaLauncher_v1.4.exe) |
+| 1.3 | 首个闭源单文件版 | [TakigawaLauncher_v1.3.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.3/TakigawaLauncher_v1.3.exe) |
 
-更早的 1.0 / 1.1 / 1.2 在 [Releases](https://github.com/YOUR_GITHUB/takigawa-launcher/releases) 里，可以拿来对比这几年界面怎么变的。
+更早的 1.0 / 1.1 / 1.2 在 [Releases](https://github.com/LongChuan-hub/TakigawaLauncher/releases) 里，可以拿来对比这几年界面怎么变的。
 
 > 所有安装包都是单文件、已做字符串加密。校验值见每个 Release 的说明，或下方的 [校验](#校验)。
 
