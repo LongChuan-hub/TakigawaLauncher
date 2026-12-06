@@ -7,7 +7,7 @@
 **把「装一个 Minecraft」压缩成一次点击。**
 单文件、免安装、带液态玻璃外观的 Windows 启动器。
 
-![version](https://img.shields.io/badge/version-1.5.6-7C6CF0?style=flat-square)
+![version](https://img.shields.io/badge/version-1.5.7-7C6CF0?style=flat-square)
 ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20x64-0A7CFF?style=flat-square)
 ![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?style=flat-square)
 ![license](https://img.shields.io/badge/license-Proprietary-9AA0A6?style=flat-square)
@@ -34,7 +34,8 @@
 
 | 版本 | 说明 | 文件 |
 | --- | --- | --- |
-| **1.5.6** ★ | 当前推荐：简称 TMCL，新增模组管理 | [TakigawaLauncher_v1.5.6.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.6/TakigawaLauncher_v1.5.6.exe) |
+| **1.5.7** ★ | 当前推荐：资源中英双名、模组缩略图、前置依赖检测 | [TakigawaLauncher_v1.5.7.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.7/TakigawaLauncher_v1.5.7.exe) |
+| 1.5.6 | 简称 TMCL，新增模组管理 | [TakigawaLauncher_v1.5.6.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.6/TakigawaLauncher_v1.5.6.exe) |
 | 1.5.5 | 半透明玻璃面板压平，动效柔和 | [TakigawaLauncher_v1.5.5.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.5/TakigawaLauncher_v1.5.5.exe) |
 | 1.5.4 | 白色分区改半透明 + 顶部高光 | [TakigawaLauncher_v1.5.4.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.4/TakigawaLauncher_v1.5.4.exe) |
 | 1.5.3 | 修标签滑块起点，次级按钮加强 | [TakigawaLauncher_v1.5.3.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.3/TakigawaLauncher_v1.5.3.exe) |
@@ -60,7 +61,13 @@
 <img src="assets/shot-mod-manager.png" width="66%">
 </div>
 
-<p align="center"><sub>模组管理：按版本列出 mods 里的 jar，启用、禁用、删除都不用再开文件夹</sub></p>
+<p align="center"><sub>模组管理：按版本列出 mods 里的 jar，带模组自己的图标和真实名称，启用、禁用、删除都不用再开文件夹</sub></p>
+
+<div align="center">
+<img src="assets/shot-deps.png" width="66%">
+</div>
+
+<p align="center"><sub>资源下载：名称自动翻成中文并列原名，前置模组标在项目下方，点一下就能跳过去</sub></p>
 
 ## 能做什么
 
@@ -71,7 +78,10 @@
 已装版本列表、一键删除、打开版本目录、刷新列表；每个版本独立存档、独立模组、独立光影；启动前自检游戏文件、Java 版本、玩家名。
 
 **找资源**
-Modrinth 搜索模组 / 光影 / 材质 / 整合包，按游戏版本与加载器过滤，选一个目标版本直接装；整合包支持 `.mrpack` 与 CurseForge 导出的 `.zip`，解压做了越界拦截。
+Modrinth 搜索模组 / 光影 / 材质 / 整合包，按游戏版本与加载器过滤，选一个目标版本直接装；名称与简介自动翻成中文、和原文一起显示；每个项目都标出前置与附属关系，缺前置时下载前会弹窗提醒并可一键跳过去。整合包支持 `.mrpack` 与 CurseForge 导出的 `.zip`，解压做了越界拦截。
+
+**管模组**
+按版本列出 mods 文件夹，直接读 jar 里的图标、真实名称和版本号；启用 / 禁用 / 删除都在窗口里点，批量操作也不用开资源管理器。
 
 **账号**
 离线模式自定义名字与 UUID；微软正版登录按提示在浏览器确认即可，令牌只留在本机配置里；多账号切换、皮肤与披风换装。
@@ -90,8 +100,8 @@ Modrinth 搜索模组 / 光影 / 材质 / 整合包，按游戏版本与加载�
 **提示缺 Java？**
 什么都不用做。启动器会按所选版本需要的版本号自动下载 Temurin JRE；如果你想用本机已有的 Java，在设置里指定路径即可。
 
-**正版登录提示审核中？**
-微软应用注册还在审核，接口暂时返回 403。离线模式不受影响。
+**正版登录提示验证没通过？**
+先确认登录的是买过 Java 版的那个微软账号。如果账号确实有正版，登录失败时窗口右下角会出现「复制诊断信息」，点一下把内容发给作者——里面有微软返回的原始状态码，能区分是账号没绑 Xbox、服务没通过审核，还是令牌被拒。离线模式不受影响。
 
 **为什么不提供源码了？**
 1.0 时期是开源的，从 1.3 起转为闭源发布：只分发单文件 exe，仓库不再包含源代码。早期版本的源码也不再单独提供。
@@ -100,6 +110,7 @@ Modrinth 搜索模组 / 光影 / 材质 / 整合包，按游戏版本与加载�
 
 | 版本 | 主题 |
 | --- | --- |
+| 1.5.7 | 资源中英双名、模组缩略图、前置依赖标注与下载前检查 |
 | 1.5.6 | 简称 TMCL，关于页精简，新增模组管理 |
 | 1.5.5 | 高光压平，回到扁平简约 |
 | 1.5.4 | 白色分区改半透明，加玻璃高光与亮边 |
@@ -118,7 +129,7 @@ Modrinth 搜索模组 / 光影 / 材质 / 整合包，按游戏版本与加载�
 每个 Release 的说明里都带 SHA256。在 PowerShell 里核对：
 
 ```powershell
-Get-FileHash .\TakigawaLauncher_v1.5.5.exe -Algorithm SHA256
+Get-FileHash .\TakigawaLauncher_v1.5.7.exe -Algorithm SHA256
 ```
 
 ## 声明
