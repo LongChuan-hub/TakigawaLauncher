@@ -7,7 +7,7 @@
 **把「装一个 Minecraft」压缩成一次点击。**
 单文件、免安装、带液态玻璃外观的 Windows 启动器。
 
-![version](https://img.shields.io/badge/version-1.5.10-7C6CF0?style=flat-square)
+![version](https://img.shields.io/badge/version-1.5.11-7C6CF0?style=flat-square)
 ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20x64-0A7CFF?style=flat-square)
 ![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?style=flat-square)
 ![license](https://img.shields.io/badge/license-Proprietary-9AA0A6?style=flat-square)
@@ -34,11 +34,11 @@
 
 | 版本 | 说明 | 文件 |
 | --- | --- | --- |
-| **1.5.10** ★ | 当前推荐：资源详情可跳 Modrinth，模组可跳 MC百科 | [TakigawaLauncher_v1.5.10.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.10/TakigawaLauncher_v1.5.10.exe) |
+| **1.5.11** ★ | 当前推荐：版本筛选收成「游戏版本 + 加载器」 | [TakigawaLauncher_v1.5.11.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.11/TakigawaLauncher_v1.5.11.exe) |
+| 1.5.10 | 资源详情可跳 Modrinth，模组可跳 MC百科 | [TakigawaLauncher_v1.5.10.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.10/TakigawaLauncher_v1.5.10.exe) |
 | 1.5.9 | 内置登录编号不再显示，留空即用内置 | [TakigawaLauncher_v1.5.9.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.9/TakigawaLauncher_v1.5.9.exe) |
 | 1.5.7 | 资源中英双名、模组缩略图、前置依赖 | [TakigawaLauncher_v1.5.7.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.7/TakigawaLauncher_v1.5.7.exe) |
 | 1.5.6 | 简称 TMCL，新增模组管理 | [TakigawaLauncher_v1.5.6.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.6/TakigawaLauncher_v1.5.6.exe) |
-| 1.5.5 | 半透明玻璃面板压平，动效柔和 | [TakigawaLauncher_v1.5.5.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.5/TakigawaLauncher_v1.5.5.exe) |
 | 1.4 | 加载器真正单版本（1.4.2） | [TakigawaLauncher_v1.4.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.4/TakigawaLauncher_v1.4.exe) |
 
 更早的 1.0 / 1.1 / 1.2 / 1.3 在 [Releases](https://github.com/LongChuan-hub/TakigawaLauncher/releases) 里，可以拿来对比这几年界面怎么变的。
@@ -78,7 +78,7 @@
 已装版本列表、一键删除、打开版本目录、刷新列表；每个版本独立存档、独立模组、独立光影；启动前自检游戏文件、Java 版本、玩家名。
 
 **找资源**
-Modrinth 搜索模组 / 光影 / 材质 / 整合包，按游戏版本与加载器过滤，选一个目标版本直接装；名称与简介自动翻成中文、和原文一起显示；每个项目都标出前置与附属关系，缺前置时下载前会弹窗提醒并可一键跳过去；选中项目后简介下方有「在 Modrinth 打开」，模组另有「MC百科」直达搜索。整合包支持 `.mrpack` 与 CurseForge 导出的 `.zip`，解压做了越界拦截。
+Modrinth 搜索模组 / 光影 / 材质 / 整合包，选一个游戏版本再挑加载器就能筛到可用文件（版本列表平铺，不再分大版本 / 小版本）；名称与简介自动翻成中文、和原文一起显示；每个项目都标出前置与附属关系，缺前置时下载前会弹窗提醒并可一键跳过去；选中项目后简介下方有「在 Modrinth 打开」，模组另有「MC百科」直达搜索。整合包支持 `.mrpack` 与 CurseForge 导出的 `.zip`，解压做了越界拦截。
 
 **管模组**
 按版本列出 mods 文件夹，直接读 jar 里的图标、真实名称和版本号；启用 / 禁用 / 删除都在窗口里点，批量操作也不用开资源管理器。
@@ -110,6 +110,7 @@ Modrinth 搜索模组 / 光影 / 材质 / 整合包，按游戏版本与加载�
 
 | 版本 | 主题 |
 | --- | --- |
+| 1.5.11 | 版本筛选合并为「游戏版本 + 加载器」，版本列表平铺 |
 | 1.5.10 | 资源详情加 Modrinth 跳转，模组额外加 MC百科 |
 | 1.5.9 | 401 诊断说明、设置页可填自定义登录编号，内置编号默认隐藏 |
 | 1.5.7 | 资源中英双名、模组缩略图、前置依赖标注与下载前检查 |
@@ -131,7 +132,7 @@ Modrinth 搜索模组 / 光影 / 材质 / 整合包，按游戏版本与加载�
 每个 Release 的说明里都带 SHA256。在 PowerShell 里核对：
 
 ```powershell
-Get-FileHash .\TakigawaLauncher_v1.5.10.exe -Algorithm SHA256
+Get-FileHash .\TakigawaLauncher_v1.5.11.exe -Algorithm SHA256
 ```
 
 ## 声明
@@ -139,6 +140,7 @@ Get-FileHash .\TakigawaLauncher_v1.5.10.exe -Algorithm SHA256
 本项目与 Mojang Studios、Microsoft 无关联，未获其背书。Minecraft 是 Mojang 的商标。启动器只做下载、安装、启动的编排，不分发游戏本体。
 
 <div align="center"><sub>Built with C# / .NET 8 / WPF · 界面用 XAML 手写，没有第三方 UI 框架</sub></div>
+
 
 
 
