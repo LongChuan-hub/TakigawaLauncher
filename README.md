@@ -7,7 +7,7 @@
 **把「装一个 Minecraft」压缩成一次点击。**
 单文件、免安装、带液态玻璃外观的 Windows 启动器。
 
-![version](https://img.shields.io/badge/version-1.5.12-7C6CF0?style=flat-square)
+![version](https://img.shields.io/badge/version-1.6.0-7C6CF0?style=flat-square)
 ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20x64-0A7CFF?style=flat-square)
 ![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?style=flat-square)
 ![license](https://img.shields.io/badge/license-Proprietary-9AA0A6?style=flat-square)
@@ -34,7 +34,8 @@
 
 | 版本 | 说明 | 文件 |
 | --- | --- | --- |
-| **1.5.12** ★ | 当前推荐：按游戏版本 + 加载器检索模组 | [TakigawaLauncher_v1.5.12.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.12/TakigawaLauncher_v1.5.12.exe) |
+| **1.6.0** ★ | 当前推荐：竖版界面 + 横版可切，四语言与官方新闻 | [TakigawaLauncher_v1.6.0.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.6.0/TakigawaLauncher_v1.6.0.exe) |
+| 1.5.12 | 按游戏版本 + 加载器检索模组 | [TakigawaLauncher_v1.5.12.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.12/TakigawaLauncher_v1.5.12.exe) |
 | 1.5.10 | 资源详情可跳 Modrinth，模组可跳 MC百科 | [TakigawaLauncher_v1.5.10.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.10/TakigawaLauncher_v1.5.10.exe) |
 | 1.5.9 | 内置登录编号不再显示，留空即用内置 | [TakigawaLauncher_v1.5.9.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.9/TakigawaLauncher_v1.5.9.exe) |
 | 1.5.7 | 资源中英双名、模组缩略图、前置依赖 | [TakigawaLauncher_v1.5.7.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.7/TakigawaLauncher_v1.5.7.exe) |
@@ -140,7 +141,6 @@ Get-FileHash .\TakigawaLauncher_v1.5.12.exe -Algorithm SHA256
 本项目与 Mojang Studios、Microsoft 无关联，未获其背书。Minecraft 是 Mojang 的商标。启动器只做下载、安装、启动的编排，不分发游戏本体。
 
 <div align="center"><sub>Built with C# / .NET 8 / WPF · 界面用 XAML 手写，没有第三方 UI 框架</sub></div>
-
 
 
 
