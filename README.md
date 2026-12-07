@@ -8,7 +8,7 @@
 
 单文件、免安装、双布局可切、四种语言的 Windows 启动器。
 
-![version](https://img.shields.io/badge/version-1.6.0-7C6CF0?style=flat-square)
+![version](https://img.shields.io/badge/version-1.6.1-7C6CF0?style=flat-square)
 ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20x64-0A7CFF?style=flat-square)
 ![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?style=flat-square)
 ![license](https://img.shields.io/badge/license-Proprietary-9AA0A6?style=flat-square)
@@ -20,9 +20,11 @@
 
 ---
 
-## 1.6.0：界面重做，功能没少
+## 1.6.1：把四种语言补到底
 
-主界面换成了手机式的**竖版逐级页面**：窄窗口、顶部返回键、底部四个快捷图标，版本和资源都是「列表 → 详情」两级推进。1.5.11 的**横版布局完整保留**，第一次打开时自己选，之后在设置里随时换。
+1.6.1 是多语言补齐：安装设置、资源详情、模组管理、登录与皮肤窗口、横版首页和设置里的残留中文全部翻成四种语言，状态栏与更新日志也跟着切。顺带修了英文 / 日文下标签挤压、披风下拉显示类名的两个小毛病。
+
+**1.6.0 的界面重做都还在**：主界面是手机式的**竖版逐级页面**——窄窗口、顶部返回键、底部四个快捷图标，版本和资源都是「列表 → 详情」两级推进。1.5.11 的**横版布局完整保留**，第一次打开时自己选，之后在设置里随时换。
 
 <div align="center">
 <img src="assets/shot-16-home.png" width="34%">
@@ -68,7 +70,8 @@
 
 | 版本 | 说明 | 文件 |
 | --- | --- | --- |
-| **1.6.0** ★ | 当前推荐：竖版界面 + 横版可切，四语言、引导与官方新闻 | [TakigawaLauncher_v1.6.0.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.6.0/TakigawaLauncher_v1.6.0.exe) |
+| **1.6.1** ★ | 当前推荐：四语言补齐，安装页 / 资源详情 / 模组 / 登录全本地化 | [TakigawaLauncher_v1.6.1.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.6.1/TakigawaLauncher_v1.6.1.exe) |
+| 1.6.0 | 竖版界面 + 横版可切，四语言、引导与官方新闻 | [TakigawaLauncher_v1.6.0.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.6.0/TakigawaLauncher_v1.6.0.exe) |
 | 1.5.12 | 按游戏版本 + 加载器检索模组 | [TakigawaLauncher_v1.5.12.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.12/TakigawaLauncher_v1.5.12.exe) |
 | 1.5.10 | 资源详情可跳 Modrinth，模组可跳 MC百科 | [TakigawaLauncher_v1.5.10.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.10/TakigawaLauncher_v1.5.10.exe) |
 | 1.4 | 加载器真正单版本（1.4.2） | [TakigawaLauncher_v1.4.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.4/TakigawaLauncher_v1.4.exe) |
@@ -140,6 +143,7 @@ Modrinth 搜索模组 / 光影 / 材质 / 整合包，搜索条上选游戏版�
 
 | 版本 | 主题 |
 | --- | --- |
+| 1.6.1 | 四种语言补齐到底：安装设置、资源详情、模组管理、登录、皮肤、横版首页与设置；修标签列与披风下拉显示 |
 | 1.6.0 | 竖版逐级界面 + 横版可切，三步引导、四语言、官方新闻与更新日志，配置移到 exe 目录 |
 | 1.5.12 | 搜索条按游戏版本 + 加载器检索，详情只负责选文件 |
 | 1.5.10 | 资源详情加 Modrinth 跳转，模组额外加 MC百科 |
@@ -158,7 +162,7 @@ Modrinth 搜索模组 / 光影 / 材质 / 整合包，搜索条上选游戏版�
 每个 Release 的说明里都带 SHA256。在 PowerShell 里核对：
 
 ```powershell
-Get-FileHash .\TakigawaLauncher_v1.6.0.exe -Algorithm SHA256
+Get-FileHash .\TakigawaLauncher_v1.6.1.exe -Algorithm SHA256
 ```
 
 ## 声明
