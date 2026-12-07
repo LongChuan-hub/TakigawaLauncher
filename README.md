@@ -93,7 +93,7 @@ Modrinth 搜索模组 / 光影 / 材质 / 整合包，搜索条上选游戏版�
 ## 常见问题
 
 **打开时 Windows 提示「已保护你的电脑」？**
-单文件自解压程序的常见现象。点「更多信息 → 仍要运行」，或在文件属性里勾选「解除锁定」。程序不联网写系统目录，配置只在 `%APPDATA%\TakigawaLauncher`。
+单文件自解压程序的常见现象。点「更多信息 → 仍要运行」，或在文件属性里勾选「解除锁定」。程序不联网写系统目录，配置和缓存都放在启动器 exe 同级的文件夹里，整个目录可以直接拷走。
 
 **第一次启动要等十几秒？**
 单文件包在首次运行时会解压运行时到临时目录，之后启动是秒开。
@@ -111,6 +111,7 @@ Modrinth 搜索模组 / 光影 / 材质 / 整合包，搜索条上选游戏版�
 
 | 版本 | 主题 |
 | --- | --- |
+| 1.6.0 | 竖版逐级界面 + 横版可切，首次引导、四语言、官方新闻与更新日志，配置移到 exe 目录 |
 | 1.5.12 | 搜索条按游戏版本 + 加载器检索，详情只负责选文件 |
 | 1.5.10 | 资源详情加 Modrinth 跳转，模组额外加 MC百科 |
 | 1.5.9 | 401 诊断说明、设置页可填自定义登录编号，内置编号默认隐藏 |
@@ -133,7 +134,7 @@ Modrinth 搜索模组 / 光影 / 材质 / 整合包，搜索条上选游戏版�
 每个 Release 的说明里都带 SHA256。在 PowerShell 里核对：
 
 ```powershell
-Get-FileHash .\TakigawaLauncher_v1.5.12.exe -Algorithm SHA256
+Get-FileHash .\TakigawaLauncher_v1.6.0.exe -Algorithm SHA256
 ```
 
 ## 声明
@@ -141,7 +142,6 @@ Get-FileHash .\TakigawaLauncher_v1.5.12.exe -Algorithm SHA256
 本项目与 Mojang Studios、Microsoft 无关联，未获其背书。Minecraft 是 Mojang 的商标。启动器只做下载、安装、启动的编排，不分发游戏本体。
 
 <div align="center"><sub>Built with C# / .NET 8 / WPF · 界面用 XAML 手写，没有第三方 UI 框架</sub></div>
-
 
 
 
