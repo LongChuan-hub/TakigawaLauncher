@@ -8,7 +8,7 @@
 
 单文件、免安装、双布局可切、四种语言的 Windows 启动器。
 
-![version](https://img.shields.io/badge/version-1.6.2-7C6CF0?style=flat-square)
+![version](https://img.shields.io/badge/version-1.6.3-7C6CF0?style=flat-square)
 ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20x64-0A7CFF?style=flat-square)
 ![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?style=flat-square)
 ![license](https://img.shields.io/badge/license-Proprietary-9AA0A6?style=flat-square)
@@ -20,9 +20,11 @@
 
 ---
 
-## 1.6.2：修好正版登录
+## 1.6.3：双层皮肤画全了
 
-1.6.2 只改一件事：**微软正版登录**。旧版读错了 Xbox 返回的 `DisplayClaims`，拿不到用户哈希 `uhs`，拼出的令牌被 Minecraft 一口回绝（401 UNAUTHORIZED）。修好之后用内置编号就能直接登录，玩家侧依旧零配置。
+1.6.3 只改一件事：**皮肤与披风页面的预览**。以前只画第一层，帽子、外套、袖子、裤腿这些第二层全都不显示；现在按 64×64 结构补齐六块叠加，并加了按像素的 alpha 合成，半透明帽檐、渐变外套能正常混出来，小头像也一起叠上帽子层。64×32 的老皮肤照旧。顺带把 exe 文件属性里一直停在 `1.3.0.0` 的版本号改回真实值。
+
+**1.6.2 的登录修复都还在**：旧版读错了 Xbox 返回的 `DisplayClaims`，拿不到用户哈希 `uhs`，拼出的令牌被 Minecraft 一口回绝（401 UNAUTHORIZED）。修好之后用内置编号就能直接登录，玩家侧依旧零配置。
 
 **1.6.1 的多语言补齐都还在**：安装设置、资源详情、模组管理、登录与皮肤窗口、横版首页和设置里的残留中文全部翻成四种语言，状态栏与更新日志也跟着切。顺带修了英文 / 日文下标签挤压、披风下拉显示类名的两个小毛病。
 
@@ -72,7 +74,8 @@
 
 | 版本 | 说明 | 文件 |
 | --- | --- | --- |
-| **1.6.2** ★ | 当前推荐：修好微软正版登录（401），其余同 1.6.1 | [TakigawaLauncher_v1.6.2.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.6.2/TakigawaLauncher_v1.6.2.exe) |
+| **1.6.3** ★ | 当前推荐：双层皮肤预览补齐（帽子 / 外套 / 袖子 / 裤腿） | [TakigawaLauncher_v1.6.3.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.6.3/TakigawaLauncher_v1.6.3.exe) |
+| 1.6.2 | 修好微软正版登录（401） | [TakigawaLauncher_v1.6.2.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.6.2/TakigawaLauncher_v1.6.2.exe) |
 | 1.6.1 | 四语言补齐：安装页 / 资源详情 / 模组 / 登录全本地化 | [TakigawaLauncher_v1.6.1.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.6.1/TakigawaLauncher_v1.6.1.exe) |
 | 1.6.0 | 竖版界面 + 横版可切，四语言、引导与官方新闻 | [TakigawaLauncher_v1.6.0.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.6.0/TakigawaLauncher_v1.6.0.exe) |
 | 1.5.12 | 按游戏版本 + 加载器检索模组 | [TakigawaLauncher_v1.5.12.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.12/TakigawaLauncher_v1.5.12.exe) |
@@ -137,7 +140,7 @@ Modrinth 搜索模组 / 光影 / 材质 / 整合包，搜索条上选游戏版�
 什么都不用做。启动器会按所选版本需要的版本号自动下载 Temurin JRE；想用本机已有的 Java，在设置里指定路径即可。
 
 **正版登录报 401 UNAUTHORIZED？**
-这不是「没买正版」的意思。Xbox 那一步已经通过，卡住的是最后一步：Minecraft 登录服务不认启动器用的登录编号。内置编号还没拿到 Mojang 的 Minecraft API 授权时就会返回 401，和账号本身无关。登录窗口会给出「复制诊断信息」，里面带着服务端原文；填了自己申请的编号可以在「设置 → 账号 → 登录服务编号」里替换；留空就用内置编号。验证账号是否正常，最直接的办法是用同一个账号在 HMCL / PCL2 登录一次。离线模式不受影响。
+1.6.1 及更早会有这个问题：Xbox 那一步已经通过，但启动器读错了返回结构，令牌里少了用户哈希，Minecraft 登录服务直接回 401。1.6.2 起已修正，内置编号也已在 Mojang 的 API 白名单里，正常情况下不会再碰到。如果 1.6.3 仍报 401：点登录窗口的「复制诊断信息」看服务端原文；确认系统时间准确；自己填过「设置 → 账号 → 登录服务编号」的可以清空回内置编号；也可以用同一个账号在 HMCL / PCL2 登录一次，排除账号本身的问题。离线模式不受影响。
 
 **为什么不提供源码了？**
 1.0 时期是开源的，从 1.3 起转为闭源发布：只分发单文件 exe，仓库不再包含源代码。
@@ -146,6 +149,7 @@ Modrinth 搜索模组 / 光影 / 材质 / 整合包，搜索条上选游戏版�
 
 | 版本 | 主题 |
 | --- | --- |
+| 1.6.3 | 皮肤预览补齐第二层：帽子 / 外套 / 袖子 / 裤腿，半透明像素正确混合 |
 | 1.6.2 | 修正 Xbox 用户哈希（uhs）读取，微软正版登录不再 401；令牌缺失时给出明确提示 |
 | 1.6.1 | 四种语言补齐到底：安装设置、资源详情、模组管理、登录、皮肤、横版首页与设置；修标签列与披风下拉显示 |
 | 1.6.0 | 竖版逐级界面 + 横版可切，三步引导、四语言、官方新闻与更新日志，配置移到 exe 目录 |
@@ -166,7 +170,7 @@ Modrinth 搜索模组 / 光影 / 材质 / 整合包，搜索条上选游戏版�
 每个 Release 的说明里都带 SHA256。在 PowerShell 里核对：
 
 ```powershell
-Get-FileHash .\TakigawaLauncher_v1.6.2.exe -Algorithm SHA256
+Get-FileHash .\TakigawaLauncher_v1.6.3.exe -Algorithm SHA256
 ```
 
 ## 声明
