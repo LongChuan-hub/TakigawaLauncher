@@ -8,7 +8,7 @@
 
 单文件、免安装、双布局可切、四种语言的 Windows 启动器。
 
-![version](https://img.shields.io/badge/version-1.6.1-7C6CF0?style=flat-square)
+![version](https://img.shields.io/badge/version-1.6.2-7C6CF0?style=flat-square)
 ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20x64-0A7CFF?style=flat-square)
 ![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?style=flat-square)
 ![license](https://img.shields.io/badge/license-Proprietary-9AA0A6?style=flat-square)
@@ -20,9 +20,11 @@
 
 ---
 
-## 1.6.1：把四种语言补到底
+## 1.6.2：修好正版登录
 
-1.6.1 是多语言补齐：安装设置、资源详情、模组管理、登录与皮肤窗口、横版首页和设置里的残留中文全部翻成四种语言，状态栏与更新日志也跟着切。顺带修了英文 / 日文下标签挤压、披风下拉显示类名的两个小毛病。
+1.6.2 只改一件事：**微软正版登录**。旧版读错了 Xbox 返回的 `DisplayClaims`，拿不到用户哈希 `uhs`，拼出的令牌被 Minecraft 一口回绝（401 UNAUTHORIZED）。修好之后用内置编号就能直接登录，玩家侧依旧零配置。
+
+**1.6.1 的多语言补齐都还在**：安装设置、资源详情、模组管理、登录与皮肤窗口、横版首页和设置里的残留中文全部翻成四种语言，状态栏与更新日志也跟着切。顺带修了英文 / 日文下标签挤压、披风下拉显示类名的两个小毛病。
 
 **1.6.0 的界面重做都还在**：主界面是手机式的**竖版逐级页面**——窄窗口、顶部返回键、底部四个快捷图标，版本和资源都是「列表 → 详情」两级推进。1.5.11 的**横版布局完整保留**，第一次打开时自己选，之后在设置里随时换。
 
@@ -70,7 +72,8 @@
 
 | 版本 | 说明 | 文件 |
 | --- | --- | --- |
-| **1.6.1** ★ | 当前推荐：四语言补齐，安装页 / 资源详情 / 模组 / 登录全本地化 | [TakigawaLauncher_v1.6.1.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.6.1/TakigawaLauncher_v1.6.1.exe) |
+| **1.6.2** ★ | 当前推荐：修好微软正版登录（401），其余同 1.6.1 | [TakigawaLauncher_v1.6.2.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.6.2/TakigawaLauncher_v1.6.2.exe) |
+| 1.6.1 | 四语言补齐：安装页 / 资源详情 / 模组 / 登录全本地化 | [TakigawaLauncher_v1.6.1.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.6.1/TakigawaLauncher_v1.6.1.exe) |
 | 1.6.0 | 竖版界面 + 横版可切，四语言、引导与官方新闻 | [TakigawaLauncher_v1.6.0.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.6.0/TakigawaLauncher_v1.6.0.exe) |
 | 1.5.12 | 按游戏版本 + 加载器检索模组 | [TakigawaLauncher_v1.5.12.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.12/TakigawaLauncher_v1.5.12.exe) |
 | 1.5.10 | 资源详情可跳 Modrinth，模组可跳 MC百科 | [TakigawaLauncher_v1.5.10.exe](https://github.com/LongChuan-hub/TakigawaLauncher/releases/download/v1.5.10/TakigawaLauncher_v1.5.10.exe) |
@@ -143,6 +146,7 @@ Modrinth 搜索模组 / 光影 / 材质 / 整合包，搜索条上选游戏版�
 
 | 版本 | 主题 |
 | --- | --- |
+| 1.6.2 | 修正 Xbox 用户哈希（uhs）读取，微软正版登录不再 401；令牌缺失时给出明确提示 |
 | 1.6.1 | 四种语言补齐到底：安装设置、资源详情、模组管理、登录、皮肤、横版首页与设置；修标签列与披风下拉显示 |
 | 1.6.0 | 竖版逐级界面 + 横版可切，三步引导、四语言、官方新闻与更新日志，配置移到 exe 目录 |
 | 1.5.12 | 搜索条按游戏版本 + 加载器检索，详情只负责选文件 |
@@ -162,7 +166,7 @@ Modrinth 搜索模组 / 光影 / 材质 / 整合包，搜索条上选游戏版�
 每个 Release 的说明里都带 SHA256。在 PowerShell 里核对：
 
 ```powershell
-Get-FileHash .\TakigawaLauncher_v1.6.1.exe -Algorithm SHA256
+Get-FileHash .\TakigawaLauncher_v1.6.2.exe -Algorithm SHA256
 ```
 
 ## 声明
